@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/image/icon/profile/ra.svg" alt="RA" width="320" />
+  <img src=".github/image/icon/profile/ra-banner.png" alt="RA" width="320" />
 </p>
 
 <h1 align="center">AI Orchestrator & Builder</h1>
