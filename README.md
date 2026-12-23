@@ -5,7 +5,7 @@
 <h1 align="center">AI Orchestrator & Builder</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=F7E596&center=true&vCenter=true&width=300&lines=JOCRAY" alt="JOCRAY" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=F7E596&center=true&vCenter=true&width=300&lines=RuslAndreev" alt="RuslAndreev" />
 </p>
 
 <p align="center">
