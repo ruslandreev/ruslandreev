@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile/world.jpg" alt="banner" width="100%" />
+  <img src=".github/image/icon/profile/ra.svg" alt="RA" width="320" />
 </p>
 
 <h1 align="center">Hello, im CEO, Bitch</h1>
@@ -9,21 +9,33 @@
 </p>
 
 <p align="center">
-  <img src=".github/banner/divider.svg" alt="" width="900" />
+  <img src=".github/image/divider.svg" alt="" width="900" />
 </p>
 
 <p align="center">
   <a href="https://code.visualstudio.com" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" height="48" />
+    <img src=".github/image/icon/tools/vscode.svg" alt="VS Code" height="48" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://deepseek.com" target="_blank">
-    <img src="https://cdn.simpleicons.org/deepseek/5786FE" alt="DeepSeek" height="48" />
+    <img src=".github/image/icon/tools/deepseek.svg" alt="DeepSeek" height="48" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://gemini.google.com" target="_blank">
-    <img src="https://cdn.simpleicons.org/googlegemini/8E75FF" alt="Google Gemini" height="48" />
+    <img src=".github/image/icon/tools/gemini.svg" alt="Google Gemini" height="48" />
   </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://qwen.ai" target="_blank">
+    <img src=".github/image/icon/tools/qwen.svg" alt="Qwen" height="48" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://elevenlabs.io" target="_blank">
+    <img src=".github/image/icon/tools/elevenlabs.svg" alt="ElevenLabs" height="48" />
+  </a>
+</p>
+
+<p align="center">
+  <img src=".github/image/divider.svg" alt="" width="900" />
 </p>
 
 <p align="center">
