@@ -1,47 +1,28 @@
-<p align="center">
-  <img src=".github/image/icon/profile/ra-banner.png" alt="RA" width="320" />
-</p>
+# RAOLI Brand & Design Identity System
 
-<h1 align="center">AI Orchestrator & Builder</h1>
+Welcome to the central repository for **RAOLI** brand assets, design tokens, and identity guidelines. This repository is the single source of truth for the visual identity of the entire RAOLI ecosystem: products, platforms, and open engineering tools built by **RAOLI**.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=F7E596&center=true&vCenter=true&width=300&lines=RuslAndreev" alt="RuslAndreev" />
-</p>
+## Repository Navigation
 
-<p align="center">
-  <img src=".github/image/divider.svg" alt="" width="900" />
-</p>
+Explore the core components of the RAOLI brand:
 
-<p align="center">
-  <a href="https://code.visualstudio.com" target="_blank">
-    <img src=".github/image/icon/tools/vscode.svg" alt="VS Code" height="48" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://deepseek.com" target="_blank">
-    <img src=".github/image/icon/tools/deepseek.svg" alt="DeepSeek" height="48" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://gemini.google.com" target="_blank">
-    <img src=".github/image/icon/tools/gemini.svg" alt="Google Gemini" height="48" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://qwen.ai" target="_blank">
-    <img src=".github/image/icon/tools/qwen.svg" alt="Qwen" height="48" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://elevenlabs.io" target="_blank">
-    <img src=".github/image/icon/tools/elevenlabs.svg" alt="ElevenLabs" height="48" />
-  </a>
-</p>
+- [🎨 Colors & Design Tokens](brand/color/) — Official brand palette and HEX values.
+- [🔤 Fonts](brand/font/) — Official **Font** typography files (`.ttf` and `.woff2`) and visual showcases.
+- [🏷️ Logotype](brand/logotype/) — High-resolution brand symbols, wordmarks, and asset licenses.
+- [📝 Name](brand/name/) — The philosophy, concept, and styling guidelines behind the RAOLI name.
+- [👤 Profile](profile/) — Public platform assets, metadata, and core community summaries.
 
-<p align="center">
-  <img src=".github/image/divider.svg" alt="" width="900" />
-</p>
+## Licensing
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruslandreev/ruslandreev/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ruslandreev/ruslandreev/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/ruslandreev/ruslandreev/output/github-snake.svg" />
-  </picture>
-</p>
+This repository does not use a single top-level license. Each subdirectory has its own terms:
+
+- [`brand/color/LICENSE`](brand/color/LICENSE) — EULA for the brand palette and design tokens
+- [`brand/font/LICENSE`](brand/font/LICENSE) — SIL Open Font License 1.1
+- [`brand/logotype/LICENSE`](brand/logotype/LICENSE) — EULA for logotypes and symbols
+- [`brand/name/LICENSE`](brand/name/LICENSE) — EULA for the RAOLI name and wordmark
+
+For commercial use or partnership inquiries, see [profile/README.md](profile/README.md).
+
+---
+
+Copyright (c) 2026 RAOLI. All rights reserved.
