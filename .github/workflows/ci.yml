@@ -1,0 +1,58 @@
+name: Validate repository
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install XML validator
+        run: sudo apt-get update && sudo apt-get install -y libxml2-utils
+
+      - name: Validate HTML (all pages)
+        run: npx --yes html-validate@9.7.1 --config docs/.htmlvalidate.json "docs/**/*.html"
+
+      - name: Validate CSS
+        run: |
+          printf '{"rules":{}}\n' > /tmp/stylelintrc.json
+          npx --yes stylelint@16.10.0 docs/assets/css/style.css --config /tmp/stylelintrc.json
+
+      - name: Validate JavaScript
+        run: node --check docs/assets/js/main.js
+
+      - name: Validate SVG and XML
+        run: |
+          find . -type f \( -name '*.svg' -o -name '*.xml' \) -not -path './.git/*' -print0 | xargs -0 -n1 xmllint --noout
+
+      - name: Validate JSON
+        run: |
+          node -e "JSON.parse(require('fs').readFileSync('docs/manifest.json','utf8')); console.log('manifest.json: OK')"
+          node -e "JSON.parse(require('fs').readFileSync('docs/.htmlvalidate.json','utf8')); console.log('docs/.htmlvalidate.json: OK')"
+
+      - name: Check required files
+        run: |
+          test -s docs/index.html
+          test -s docs/stack.html
+          test -s docs/identity.html
+          test -s docs/channels.html
+          test -s docs/assets/css/style.css
+          test -s docs/assets/js/main.js
+          test -s docs/manifest.json
+          test -s docs/robots.txt
+          test -s docs/sitemap.xml

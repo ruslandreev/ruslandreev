@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="512" height="512">
+  <g transform="translate(-0.84, -22) scale(1.0145)">
+    <g transform="translate(0, 6)">
+      <path d="M 16 268 C 28 198, 76 175, 128 175 C 180 175, 226 198, 238 268 Z"
+        fill="#101010" stroke="#F7E596" stroke-width="3"/>
+      <path d="M 118 182 L 156 184 L 169 268 L 122 268 Z"
+        fill="#101010" stroke="#F7E596" stroke-width="3"/>
+      <path d="M 88 184 L 101 268 M 120 182 L 125 268 M 156 184 L 169 268 M 184 190 L 210 268"
+        stroke="#F7E596" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+      <g transform="translate(107, 222) rotate(-6) scale(0.85)" fill="#F7E596">
+        <circle cx="0" cy="-8" r="5.5"/>
+        <circle cx="-6.5" cy="1" r="5.5"/>
+        <circle cx="6.5" cy="1" r="5.5"/>
+        <path d="M -2 2 L 2 2 L 4 11 L -4 11 Z"/>
+      </g>
+      <g transform="translate(178, 226) rotate(8) scale(0.85)" fill="#F7E596">
+        <circle cx="0" cy="-8" r="5.5"/>
+        <circle cx="-6.5" cy="1" r="5.5"/>
+        <circle cx="6.5" cy="1" r="5.5"/>
+        <path d="M -2 2 L 2 2 L 4 11 L -4 11 Z"/>
+      </g>
+    </g>
+    <path d="M 85 95 C 82 140, 102 182, 148 182 C 188 182, 206 142, 198 92 Z"
+      fill="#F7E596" stroke="#101010" stroke-width="2.5"/>
+    <g>
+      <path d="M 85 104
+        C 72 108, 67 120, 72 130
+        C 63 138, 63 152, 72 160
+        C 68 171, 76 182, 88 182
+        C 93 192, 106 194, 114 189
+        C 122 197, 136 198, 144 193
+        C 153 198, 166 196, 173 188
+        C 183 191, 195 184, 195 173
+        C 206 168, 210 155, 204 145
+        C 212 136, 212 122, 204 114
+        C 209 104, 204 94, 195 94
+        C 196 126, 191 150, 177 162
+        C 163 172, 127 172, 109 161
+        C 95 149, 87 126, 85 104 Z"
+        fill="#F7E596" stroke="#101010" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M 80 164 C 80 159, 87 159, 87 164 C 87 169, 81 170, 78 166"
+        fill="none" stroke="#101010" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 183 164 C 183 159, 190 159, 190 164 C 190 169, 184 170, 181 166"
+        fill="none" stroke="#101010" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 130 183 Q 143 187 156 183"
+        fill="none" stroke="#101010" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(0, 2)">
+      <path d="M 140 154 Q 147 160 154 154"
+        fill="none" stroke="#101010" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 146 146 C 141 142, 132 145, 127 151 C 123 155, 118 153, 119 148"
+        fill="none" stroke="#101010" stroke-width="5.5" stroke-linecap="round"/>
+      <path d="M 148 146 C 153 142, 162 145, 167 151 C 171 155, 176 153, 175 148"
+        fill="none" stroke="#101010" stroke-width="5.5" stroke-linecap="round"/>
+    </g>
+    <ellipse cx="147" cy="134" rx="9" ry="7.5"
+      fill="#F7E596" stroke="#101010" stroke-width="2.5"/>
+    <g transform="rotate(-8, 138, 110)">
+      <path d="M 85 95 C 85 88, 134 88, 137 94 L 143 94 C 146 88, 193 88, 193 95 L 191 118 C 190 128, 148 128, 145 117 L 142 106 L 138 106 L 135 117 C 132 128, 88 128, 87 118 Z"
+        fill="#101010" stroke="#F7E596" stroke-width="2"/>
+      <rect x="92" y="94" width="41" height="26" rx="7"
+        fill="#101010" stroke="#F7E596" stroke-width="2"/>
+      <rect x="147" y="94" width="41" height="26" rx="7"
+        fill="#101010" stroke="#F7E596" stroke-width="2"/>
+    </g>
+    <g transform="translate(44, 16) rotate(-10, 115, 65) scale(0.8)">
+      <path d="M 32 76
+        L 25 46
+        C 16 44, 15 30, 26 28
+        C 26 17, 42 17, 42 28
+        C 53 30, 52 44, 43 46
+        L 56 64
+        L 76 34
+        C 66 32, 65 17, 77 15
+        C 77 3, 95 3, 95 15
+        C 107 17, 106 32, 96 34
+        L 112 64
+        L 134 34
+        C 124 32, 123 17, 135 15
+        C 135 3, 153 3, 153 15
+        C 165 17, 164 32, 154 34
+        L 168 64
+        L 184 48
+        C 176 46, 175 33, 185 31
+        C 185 21, 200 21, 200 31
+        C 210 33, 209 46, 201 48
+        L 190 82
+        Q 110 98 32 76 Z"
+        fill="#F7E596" stroke="#101010" stroke-width="2.8"/>
+      <path d="M 32 75 Q 60 85 84 79 Q 112 73 140 81 Q 168 88 190 81 L 187 91 Q 110 106 35 85 Z"
+        fill="#101010" stroke="#F7E596" stroke-width="2.2"/>
+      <path d="M 35 84 Q 62 93 85 88 Q 112 82 140 90 Q 166 96 187 90 L 184 101 Q 110 116 39 95 Z"
+        fill="#101010" stroke="#F7E596" stroke-width="2.2"/>
+    </g>
+  </g>
+</svg>

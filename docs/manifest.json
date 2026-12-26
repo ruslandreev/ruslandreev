@@ -1,0 +1,24 @@
+{
+  "id": "/byraoli/",
+  "name": "RAOLI — Content-creator & AI Orchestrator",
+  "short_name": "RAOLI",
+  "description": "RAOLI — content-creator and AI orchestrator. Focus areas, working stack, brand identity, and official channels.",
+  "start_url": "/byraoli/",
+  "scope": "/byraoli/",
+  "display": "standalone",
+  "background_color": "#101010",
+  "theme_color": "#101010",
+  "icons": [
+    {
+      "src": "assets/svg/RAOLI-sign.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}

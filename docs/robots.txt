@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://byraoli.github.io/byraoli/sitemap.xml

@@ -37,7 +37,7 @@
 ---
 
 <p align="center">
-  <a href="https://raoli.xyz" target="_blank">
+  <a href="https://byraoli.github.io/byraoli" target="_blank">
     <img src=".github/image/icon/social/website.svg" alt="RAOLI" height="48" />
   </a>
   &nbsp;&nbsp;&nbsp;
