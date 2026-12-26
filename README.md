@@ -41,27 +41,22 @@
     <img src=".github/image/icon/social/website.svg" alt="RAOLI" height="48" />
   </a>
   &nbsp;&nbsp;&nbsp;
-<p align="center">
   <a href="https://tiktok.com/@raoli.tv" target="_blank">
     <img src=".github/image/icon/social/tiktok.svg" alt="TikTok" height="48" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <p align="center">
   <a href="https://t.me/raoli_tg" target="_blank">
     <img src=".github/image/icon/social/telegram.svg" alt="Telegram" height="48" />
   </a>
   &nbsp;&nbsp;&nbsp;
-    <p align="center">
   <a href="https://twitch.tv/raolitv" target="_blank">
     <img src=".github/image/icon/social/twitch.svg" alt="Twitch" height="48" />
   </a>
   &nbsp;&nbsp;&nbsp;
-      <p align="center">
   <a href="https://youtube.com/@raolimg" target="_blank">
     <img src=".github/image/icon/social/youtube.svg" alt="YouTube" height="48" />
   </a>
     &nbsp;&nbsp;&nbsp;
-      <p align="center">
   <a href="https://dalink.to/raoli" target="_blank">
     <img src=".github/image/icon/social/dalink.svg" alt="DonationAlerts" height="48" />
   </a>
