@@ -66,6 +66,8 @@
   <img src=".github/image/divider.svg" alt="" width="900" />
 </p>
 
+For inquiries, collaborations, commercial licensing, or joining the team, reach out directly via [Telegram](https://t.me/raoli_tg). To support ongoing production and new releases, you can contribute on [DonationAlerts](https://dalink.to/raoli).
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byraoli/byraoli/output/github-snake-dark.svg" />
