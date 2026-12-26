@@ -5,7 +5,7 @@
 <h1 align="center">Content-creator & AI Orchestrator</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=F7E596&center=true&vCenter=true&width=300&lines=byraoli" alt="RAOLI" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=F7E596&center=true&vCenter=true&width=300&lines=RAOLI" alt="RAOLI" />
 </p>
 
 <p align="center">
