@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="brand/logotype/image/svg/RAOLI-sign.svg" alt="RA" width="320" />
+  <img src="profile/RAOLI-banner.png" alt="RA" width="320" />
 </p>
 
 <h1 align="center">Content-creator & AI Orchestrator</h1>
