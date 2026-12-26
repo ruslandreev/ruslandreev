@@ -60,6 +60,11 @@
   <a href="https://youtube.com/@raolimg" target="_blank">
     <img src=".github/image/icon/social/youtube.svg" alt="YouTube" height="48" />
   </a>
+    &nbsp;&nbsp;&nbsp;
+      <p align="center">
+  <a href="https://dalink.to/raoli" target="_blank">
+    <img src=".github/image/icon/social/dalink.svg" alt="DonationAlerts" height="48" />
+  </a>
 </p>
 
 <p align="center">
