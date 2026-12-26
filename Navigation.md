@@ -10,7 +10,6 @@ Explore the core components of the RAOLI brand:
 - [🔤 Fonts](brand/font/) — Official **Font** typography files (`.ttf` and `.woff2`) and visual showcases.
 - [🏷️ Logotype](brand/logotype/) — High-resolution brand symbols, wordmarks, and asset licenses.
 - [📝 Name](brand/name/) — The philosophy, concept, and styling guidelines behind the RAOLI name.
-- [👤 Profile](profile/) — Public platform assets, metadata, and core community summaries.
 
 ## Licensing
 
